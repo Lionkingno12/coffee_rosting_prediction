@@ -15,6 +15,10 @@ def Dense(a_in,w,b):
         g=sigmoid(f)
         a_out[i]=g
     return a_out
+def Dense_2(a_in,w,b):
+    z=np.matmul(a_in,w)+b
+    a_out=sigmoid(z)
+    return a_out
 def Sequential(a_in,w1,b1,w2,b2):
     a1=Dense(a_in,w1,b1)
     a2=Dense(a1,w2,b2)

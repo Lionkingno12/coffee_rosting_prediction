@@ -3,8 +3,8 @@ import numpy as np
 from keras.models import Sequential
 from keras.layers import Dense
 model=Sequential(
-    Dense(units=3,activation="sigmoid",name="layer 1"),
-    Dense(units=1,activation="sigmoid",name="layer 2")
+    Dense(units=3,activation="sigmoid",name="layer1"),
+    Dense(units=1,activation="sigmoid",name="layer2")
 )
 model.compile()
 model.fit()
